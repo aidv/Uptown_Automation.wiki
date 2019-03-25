@@ -2,7 +2,7 @@
 1. [Prerequisite](https://github.com/aidv/Uptown_Automation/wiki/1.-Prerequisite)
 2. [HDD preparation](https://github.com/aidv/Uptown_Automation/wiki/2.-HDD-preparation)
 3. Installation
-   1. [MSDOS 6.22](https://github.com/aidv/Uptown_Automation/wiki/3.-Installing-MSDOS-6.22)
+   1. [MSDOS 6.22](https://github.com/aidv/Uptown_Automation/wiki/3-i.-Installing-MSDOS-6.22)
    2. [Windows 3.1]()
 4. [Installing Uptown Automation Software](https://github.com/aidv/Uptown_Automation/wiki/4.-Installing-Uptown-Automation-Software)
 5. [Testing](https://github.com/aidv/Uptown_Automation/wiki/5.-Testing)
