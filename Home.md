@@ -2,7 +2,7 @@
 
 # Uptown Automation Systems
 
-[Uptown Automation Systems Inc](http://www.faders.com/) was a company that manufactured fader automation systems for music mixing consoles, such as the Raindirk Audio Symphony LN2.
+[Uptown Automation Systems Inc](http://www.faders.com/), founded 1988 (annual sales US$5M - US$10M) was a company that manufactured fader automation systems for music mixing consoles, such as the Raindirk Audio Symphony LN2.
 
 Uptown Automation Systems Inc was acquired by API (Audio Products Inc) around 1995 which itself was acquired by Columbia, Md.-based ATI Group around 1999.
 
