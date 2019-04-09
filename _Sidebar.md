@@ -9,3 +9,7 @@
 6. [Done](https://github.com/aidv/Uptown_Automation/wiki/6.-Done)
 7. [Notes](https://github.com/aidv/Uptown_Automation/wiki/7.-Notes)
 8. [Resources](https://github.com/aidv/Uptown_Automation/wiki/8.-Resources)
+
+***
+
+[Troubleshooting](https://github.com/aidv/Uptown_Automation/wiki/Troubleshooting)
