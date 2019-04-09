@@ -12,4 +12,4 @@
 
 ***
 
-[Troubleshooting & Service](https://github.com/aidv/Uptown_Automation/wiki/Troubleshooting)
+[Troubleshooting & Service](https://github.com/aidv/Uptown_Automation/wiki/Troubleshooting-&-Service)
